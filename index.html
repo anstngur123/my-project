@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Linktree</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: #f3f4f6;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 50px 20px;
+            margin: 0;
+        }
+        .profile-pic {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            background-color: #ddd;
+            margin-bottom: 15px;
+            object-fit: cover;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        .profile-name {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #111827;
+            margin-bottom: 8px;
+        }
+        .profile-bio {
+            font-size: 1rem;
+            color: #4b5563;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        .link-container {
+            width: 100%;
+            max-width: 400px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .link-btn {
+            background-color: white;
+            color: #1f2937;
+            text-decoration: none;
+            padding: 16px 20px;
+            border-radius: 30px;
+            text-align: center;
+            font-weight: 600;
+            font-size: 1rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            transition: transform 0.2s, box-shadow 0.2s;
+            border: 1px solid #e5e7eb;
+        }
+        .link-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+            background-color: #f9fafb;
+        }
+    </style>
+</head>
+<body>
+
+    <img src="https://github.com/anstngur123.png" alt="Profile" class="profile-pic">
+    <div class="profile-name">@anstngur123</div>
+    <div class="profile-bio">개발자 포트폴리오 및 프로젝트 모음 🚀</div>
+
+    <div class="link-container">
+        <a href="https://github.com/anstngur123" target="_blank" class="link-btn">🐙 GitHub 프로필 가기</a>
+        <a href="https://링크를_입력하세요.com" target="_blank" class="link-btn">💻 진행 중인 프로젝트 1</a>
+        <a href="https://링크를_입력하세요.com" target="_blank" class="link-btn">📱 진행 중인 프로젝트 2</a>
+        <a href="https://링크를_입력하세요.com" target="_blank" class="link-btn">📝 기술 블로그</a>
+    </div>
+
+</body>
+</html>
